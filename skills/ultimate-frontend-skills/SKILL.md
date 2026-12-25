@@ -65,6 +65,26 @@ references that disagree, and `study --awards "<technique>"` renders them.
 plugin supplies the chassis, motion, 3D and verification; never tell the user
 to install something mid-build (`references/plugins.md`).
 
+## A page that exists, or one somebody called AI-generated
+
+Most work is this: a section to redo, a blog post, "the boxes look weird". The
+scaffolder has no part in it, so these are the gates.
+
+1. **Look before the first line of CSS.** `webdesign.mjs study <three urls of
+   the same kind of page> --out <dir>`, then open the pictures. Say to yourself
+   what carries each of them; it is almost never an effect.
+2. **Take the colour and the shape from the subject**: its logo, its material,
+   its own picture. A colour nobody can explain is the default.
+3. **Leave out** violet running into blue, glass panels with a light edge,
+   coloured glows, gradient numbers and the same rounded card many times.
+   A hook names these the moment they are written; do not argue with it, change
+   them, unless the person asked for exactly that.
+4. **Measure**: `webdesign.mjs tells <url>` before you show it, and read the
+   PNGs at 1440 and 390.
+
+When someone says it looks AI-generated, do not tune the same page: go back
+to 1.
+
 ## Surfaces
 
 | Surface | Read |

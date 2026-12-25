@@ -1,5 +1,5 @@
 {
-  "description": "Points Claude at the ultimate-frontend-skills skill when a prompt is clearly about building or restyling a web page. Silent on every other prompt, so it costs nothing the rest of the time.",
+  "description": "Points Claude at the ultimate-frontend-skills skill, with the commands that show real pages and measure this one, when a prompt is clearly about building, restyling or disliking the look of a page. After a page or stylesheet was written, and before a turn ends, says once when it has the look people call AI-generated. Silent on everything else, so it costs nothing the rest of the time. UFS_SLOP=off turns the second part off.",
   "hooks": {
     "UserPromptSubmit": [
       {
@@ -8,6 +8,34 @@
             "type": "command",
             "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/nudge.mjs\"",
             "timeout": 5
+          },
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/slop-watch.mjs\"",
+            "timeout": 8
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/slop-watch.mjs\"",
+            "timeout": 8
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/slop-watch.mjs\"",
+            "timeout": 8
           }
         ]
       }

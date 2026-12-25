@@ -399,7 +399,7 @@ Every public repository under [ridelink0](https://github.com/ridelink0), one
 line each. Each answered on GitHub on 2026-11-08 and none is archived; that is
 a link check, not a clean build of each one.
 
-- [ultimate-frontend-skills](https://github.com/ridelink0/ultimate-frontend-skills) - this suite: UFS 6.12.0, Usage Limits 1.46.0 and image-deep-research 1.2.2 in one marketplace, with Computer Use 0.12.0 in `plugins/computer-use`.
+- [ultimate-frontend-skills](https://github.com/ridelink0/ultimate-frontend-skills) - this suite: UFS 6.13.0, Usage Limits 1.46.0 and image-deep-research 1.2.2 in one marketplace, with Computer Use 0.12.0 in `plugins/computer-use`.
 - [claude-code-usage-limits](https://github.com/ridelink0/claude-code-usage-limits) - where Usage Limits started; its source now lives in `plugins/usage-limits` here.
 - [image-deep-research](https://github.com/ridelink0/image-deep-research) - upstream of the image research skill vendored in `skills/image-deep-research`.
 - [claude-computer-use](https://github.com/ridelink0/claude-computer-use) - computer use for Claude Code on Windows and macOS through the accessibility tree.
@@ -429,8 +429,8 @@ Or drive it directly:
 
 ## Privacy
 
-Nothing is collected and nothing reaches the author. The prompt hook reads
-prompts on your machine only. Network requests happen only when a command
+Nothing is collected and nothing reaches the author. The hooks read
+prompts, and the pages and stylesheets just written, on your machine only. Network requests happen only when a command
 needs them: Poly Haven and ambientCG for textures and HDRIs, pollinations.ai
 for `assets gen --model pollinations` (it gets the prompt you give it), the
 reference sites and sites you name (rendered in a throwaway headless browser

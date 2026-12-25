@@ -2,6 +2,15 @@
 
 Releases before 6.5.0 are recorded in their tag commits (`git log v6.4.2`) and on the GitHub releases page.
 
+## 6.13.0 - 2026-12-24
+
+The plugin was installed while a page was built with violet running into blue, glass cards, coloured glows and gradient numbers, and it said nothing until the person had complained four times. Three reasons, three fixes:
+
+- The reminder only heard words like "website". `hooks/nudge.mjs` now also hears a blog, a page or a UI beside a word about how it looks, a stylesheet and a local address, and it hears "this looks AI-generated" on its own. What it says starts with the references: look at three real pages with `study`, take the colour from the subject, measure with `tells`, each with the full command. "Write a blog post about SQL joins" is still none of its business.
+- No check knew the look. `scripts/slop.mjs` finds violet running into blue (by hue, in hex, rgb, hsl, oklch, through custom properties and in Tailwind classes), glass panels, coloured glows and gradient letters. The audit reports them with what to do instead.
+- Nothing read a page after it was written. `hooks/slop-watch.mjs` does, after every write and once more before a turn ends for files written through a shell, and speaks once for each file and finding. `UFS_SLOP=off` turns it off.
+- SKILL.md has a route for a page that already exists, which is most work and had none.
+
 ## 6.12.0 - 2026-11-25
 
 - Codex: the plugin brings its own Codex hooks (`hooks/codex-hooks.json`, named in `.codex-plugin/plugin.json`). A SessionStart hook says where the plugin is installed, because Codex leaves `${CLAUDE_PLUGIN_ROOT}` empty in the commands the skills and slash commands give, and every one of them failed there as `node "/scripts/webdesign.mjs"`. The skill and all 22 commands now say to put the plugin folder in its place, and where to find it without the note. Codex runs the hooks once they are trusted in /hooks.

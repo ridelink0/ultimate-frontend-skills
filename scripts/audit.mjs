@@ -8,6 +8,7 @@ import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs';
 import { join, extname, relative, basename, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { aiTells } from './tells.mjs';
+import { slopIn } from './slop.mjs';
 
 const EMOJI = /[\u{1F000}-\u{1FAFF}\u{2600}-\u{26FF}\u{2700}-\u{27BF}\u{FE0F}\u{1F1E6}-\u{1F1FF}]/u;
 
@@ -271,6 +272,10 @@ function slopChecks(hRaw, css, n, E, W) {
   // 3. gradient text
   if (/background-clip\s*:\s*text/i.test(blob) && /color\s*:\s*transparent/i.test(blob))
     W(`${n}: gradient text (background-clip:text) - a top-weighted tell`);
+
+  // 3b. the look itself: violet into blue, glass, glows, gradient letters everywhere (scripts/slop.mjs)
+  const look = new Map([...slopIn(css, 'page.css'), ...slopIn(h, 'page.html')].map((f) => [f.id, f]));
+  for (const f of look.values()) W(`${n}: ${f.what}. Instead: ${f.instead}. [${f.id}]`);
 
   // 4. aurora / blob backdrops. backdrop-filter on a card is not this, so the
   //    blur has to be a plain filter and the blobs have to be numerous.
