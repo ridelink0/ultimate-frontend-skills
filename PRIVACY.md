@@ -4,11 +4,18 @@ Ultimate Frontend Skills collects nothing about you. It has no account, no
 analytics, no telemetry and no server of its own, and nothing it does is sent
 to its author.
 
-## The prompt hook
+## The hooks
 
 `hooks/nudge.mjs` reads each prompt on your machine to decide whether it is
-about building or restyling a page, and if so prints one line pointing Claude
-at the skill. The prompt is not stored or sent anywhere.
+about building or restyling a page, and if so prints one paragraph pointing
+Claude at the skill. The prompt is not stored or sent anywhere.
+
+`hooks/slop-watch.mjs` reads a page or stylesheet after Claude wrote it and,
+before a turn ends, the pages and stylesheets `git status` lists as changed
+since the session began. It looks for four patterns and tells Claude about them
+once. What it keeps is a small file in your temporary folder with the time the
+session began and the paths it has already spoken about. `UFS_SLOP=off` turns
+it off.
 
 ## What leaves your machine
 

@@ -71,7 +71,7 @@ commands/*.md                   one slash command per capability, /ultimate-fron
                                 video-from-references
                                 webdesign
                                 atelier is the compatibility alias for the old name
-hooks/                          UserPromptSubmit nudge
+hooks/                          UserPromptSubmit nudge; slop-watch after a write and before a turn ends
 ```
 
 Constraints:

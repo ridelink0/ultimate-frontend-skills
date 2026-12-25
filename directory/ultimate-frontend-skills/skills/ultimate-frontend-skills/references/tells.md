@@ -46,6 +46,29 @@ Public scanners weight these above everything else. In descending order:
 Then: gradient-letter avatars on testimonials, aurora/mesh blob backdrops,
 crushed display tracking, the icon tile above every feature card.
 
+## The look itself: violet, glass, glow
+
+One tell alone is an accident. Four together are what people mean by "it looks
+AI-generated": **violet running into blue, see-through panels with a light top
+edge, coloured glows, and numbers in gradient letters**. `slop.mjs` (full edition only)
+finds them in the source, by hue and in any notation. The hook runs it after
+every write and before a turn ends, and the audit runs it too.
+
+What replaced it on the page it was written for (2026-12-24, a launch post):
+
+| Before | After |
+|---|---|
+| violet to blue on every accent | the five flat blues of the product's own pixel logo |
+| glass cards with gaps | one table with hairlines, the own column filled |
+| glow behind the best number | the best number in heavier ink |
+| a pill of tabs | three words, the active one underlined |
+| boxes of features | a list, titles on the left, text on the right |
+| a chart made of blurred bars | one square for every 1,000 tokens, in the logo's squares |
+
+The page got calmer and more its own at the same time, because every
+replacement came out of the subject. Taking an effect away without putting the
+subject in its place only gives the grey version of the same page.
+
 ## About cream, and about the italic
 
 Two things this skill does are on the list. Both are deliberate, and both have a
